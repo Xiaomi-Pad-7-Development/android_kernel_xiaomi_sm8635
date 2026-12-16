@@ -126,12 +126,6 @@ static unsigned char HID_TouchReportDescriptor[] = {
 	0x09, 0x51,		/*     Usage (Contact Identifier) */
 	0x95, 0x01,		/*     Report Count (1) */
 	0x81, 0x02,		/*     Input (Data,Var,Abs) */
-	0x15, 0x00,		/*     Logical Minimum (0) */
-	0x26, 0xFF, 0xFF,	/*     Logical Maximum (65535) */
-	0x75, 0x10,		/*     Report Size (16) */
-	0x09, 0x30,		/*     Usage (Tip Pressure) */
-	0x95, 0x01,		/*     Report Count (1) */
-	0x81, 0x02,		/*     Input (Data,Var,Abs) */
 	0x05, 0x01,		/*     Usage Page (Generic Desktop) */
 	0x15, 0x00,		/*     Logical Minimum (0) */
 	0x26, 0x7F, 0x0C,	/*     Logical Maximum (3199) */
@@ -165,12 +159,6 @@ static unsigned char HID_TouchReportDescriptor[] = {
 	0x09, 0x51,		/*     Usage (Contact Identifier) */
 	0x95, 0x01,		/*     Report Count (1) */
 	0x81, 0x02,		/*     Input (Data,Var,Abs) */
-	0x15, 0x00,		/*     Logical Minimum (0) */
-	0x26, 0xFF, 0xFF,	/*     Logical Maximum (65535) */
-	0x75, 0x10,		/*     Report Size (16) */
-	0x09, 0x30,		/*     Usage (Tip Pressure) */
-	0x95, 0x01,		/*     Report Count (1) */
-	0x81, 0x02,		/*     Input (Data,Var,Abs) */
 	0x05, 0x01,		/*     Usage Page (Generic Desktop) */
 	0x15, 0x00,		/*     Logical Minimum (0) */
 	0x26, 0x7F, 0x0C,	/*     Logical Maximum (3199) */
@@ -202,12 +190,6 @@ static unsigned char HID_TouchReportDescriptor[] = {
 	0x81, 0x03,		/*     Input (Cnst,Var,Abs) */
 	0x75, 0x08,		/*     Report Size (8) */
 	0x09, 0x51,		/*     Usage (Contact Identifier) */
-	0x95, 0x01,		/*     Report Count (1) */
-	0x81, 0x02,		/*     Input (Data,Var,Abs) */
-	0x15, 0x00,		/*     Logical Minimum (0) */
-	0x26, 0xFF, 0xFF,	/*     Logical Maximum (65535) */
-	0x75, 0x10,		/*     Report Size (16) */
-	0x09, 0x30,		/*     Usage (Tip Pressure) */
 	0x95, 0x01,		/*     Report Count (1) */
 	0x81, 0x02,		/*     Input (Data,Var,Abs) */
 	0x05, 0x01,		/*     Usage Page (Generic Desktop) */
